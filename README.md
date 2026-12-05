@@ -2,7 +2,7 @@
 
 Dataset : [Full TMDB Movies Dataset 2024 (1M Movies)](https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies)
 Types NoSQL : **Document** (PouchDB) + **Graphe** (Apache AGE)
-Groupe : Rami Yahya, Baydou Zoubair, Darbouti Ayoub, El Hamdaoui Mohammed
+
 
 ## Structure
 
