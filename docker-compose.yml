@@ -1,0 +1,16 @@
+# Lance Apache AGE (PostgreSQL + extension graphe) :   docker compose up -d
+# Évite les erreurs de retour à la ligne de PowerShell avec "docker run \"
+services:
+  age:
+    image: apache/age
+    container_name: age
+    ports:
+      - "5455:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: tmdb
+    volumes:
+      - age_data:/var/lib/postgresql/data
+volumes:
+  age_data:

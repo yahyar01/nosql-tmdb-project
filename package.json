@@ -1,0 +1,20 @@
+{
+  "name": "nosql-tmdb",
+  "version": "1.0.0",
+  "description": "Projet NoSQL : TMDB Movies - PouchDB (document) + Apache AGE (graphe)",
+  "main": "server/server.js",
+  "scripts": {
+    "extract": "node scripts/extract.js",
+    "load:pouch": "node scripts/load-pouch.js",
+    "load:age": "node scripts/load-age.js",
+    "start": "node server/server.js",
+    "mock": "node server/mock-server.js"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "express": "^4.19.2",
+    "pg": "^8.11.5",
+    "pouchdb": "^9.0.0",
+    "pouchdb-find": "^9.0.0"
+  }
+}

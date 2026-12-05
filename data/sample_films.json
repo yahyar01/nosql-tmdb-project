@@ -1,0 +1,399 @@
+[
+  {
+    "id": "27205",
+    "title": "Inception",
+    "original_title": "Inception",
+    "release_date": "2010-07-15",
+    "release_year": 2010,
+    "status": "Released",
+    "runtime": 148,
+    "budget": 160000000,
+    "revenue": 825532764,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "production_companies": [
+      "Legendary Pictures",
+      "Syncopy",
+      "Warner Bros. Pictures"
+    ],
+    "production_countries": [
+      "United Kingdom",
+      "United States of America"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "157336",
+    "title": "Interstellar",
+    "original_title": "Interstellar",
+    "release_date": "2014-11-05",
+    "release_year": 2014,
+    "status": "Released",
+    "runtime": 169,
+    "budget": 165000000,
+    "revenue": 701729206,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Science Fiction"
+    ],
+    "production_companies": [
+      "Legendary Pictures",
+      "Syncopy",
+      "Lynda Obst Productions"
+    ],
+    "production_countries": [
+      "United Kingdom",
+      "United States of America"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "155",
+    "title": "The Dark Knight",
+    "original_title": "The Dark Knight",
+    "release_date": "2008-07-16",
+    "release_year": 2008,
+    "status": "Released",
+    "runtime": 152,
+    "budget": 185000000,
+    "revenue": 1004558444,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Drama",
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "production_companies": [
+      "DC Comics",
+      "Legendary Pictures",
+      "Syncopy",
+      "Warner Bros. Pictures"
+    ],
+    "production_countries": [
+      "United Kingdom",
+      "United States of America"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "374720",
+    "title": "Dunkirk",
+    "original_title": "Dunkirk",
+    "release_date": "2017-07-19",
+    "release_year": 2017,
+    "status": "Released",
+    "runtime": 106,
+    "budget": 100000000,
+    "revenue": 526940665,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Drama",
+      "Action",
+      "Thriller",
+      "War"
+    ],
+    "production_companies": [
+      "Syncopy",
+      "Warner Bros. Pictures"
+    ],
+    "production_countries": [
+      "United States of America",
+      "United Kingdom"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "496243",
+    "title": "Parasite",
+    "original_title": "Parasite",
+    "release_date": "2019-05-30",
+    "release_year": 2019,
+    "status": "Released",
+    "runtime": 133,
+    "budget": 11363000,
+    "revenue": 496000000,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Comedy",
+      "Thriller",
+      "Drama"
+    ],
+    "production_companies": [
+      "Barunson E&A",
+      "CJ Entertainment"
+    ],
+    "production_countries": [
+      "South Korea"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "680",
+    "title": "Pulp Fiction",
+    "original_title": "Pulp Fiction",
+    "release_date": "1994-09-10",
+    "release_year": 1994,
+    "status": "Released",
+    "runtime": 154,
+    "budget": 8000000,
+    "revenue": 213928762,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Thriller",
+      "Crime"
+    ],
+    "production_companies": [
+      "Miramax",
+      "A Band Apart",
+      "Jersey Films"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "238",
+    "title": "The Godfather",
+    "original_title": "The Godfather",
+    "release_date": "1972-03-14",
+    "release_year": 1972,
+    "status": "Released",
+    "runtime": 175,
+    "budget": 6000000,
+    "revenue": 245066411,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "production_companies": [
+      "Paramount Pictures",
+      "Alfran Productions"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "194",
+    "title": "Amélie",
+    "original_title": "Amélie",
+    "release_date": "2001-04-25",
+    "release_year": 2001,
+    "status": "Released",
+    "runtime": 122,
+    "budget": 10000000,
+    "revenue": 174000000,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "production_companies": [
+      "UGC",
+      "Claudie Ossard Productions"
+    ],
+    "production_countries": [
+      "France",
+      "Germany"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "862",
+    "title": "Toy Story",
+    "original_title": "Toy Story",
+    "release_date": "1995-10-30",
+    "release_year": 1995,
+    "status": "Released",
+    "runtime": 81,
+    "budget": 30000000,
+    "revenue": 394436586,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family",
+      "Comedy"
+    ],
+    "production_companies": [
+      "Pixar",
+      "Walt Disney Pictures"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "354912",
+    "title": "Coco",
+    "original_title": "Coco",
+    "release_date": "2017-10-27",
+    "release_year": 2017,
+    "status": "Released",
+    "runtime": 105,
+    "budget": 175000000,
+    "revenue": 800526015,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Family",
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "production_companies": [
+      "Pixar",
+      "Walt Disney Pictures"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "1726",
+    "title": "Iron Man",
+    "original_title": "Iron Man",
+    "release_date": "2008-04-30",
+    "release_year": 2008,
+    "status": "Released",
+    "runtime": 126,
+    "budget": 140000000,
+    "revenue": 585174222,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "production_companies": [
+      "Marvel Studios",
+      "Paramount Pictures",
+      "Fairview Entertainment"
+    ],
+    "production_countries": [
+      "Canada",
+      "United States of America"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  },
+  {
+    "id": "24428",
+    "title": "The Avengers",
+    "original_title": "The Avengers",
+    "release_date": "2012-04-25",
+    "release_year": 2012,
+    "status": "Released",
+    "runtime": 143,
+    "budget": 220000000,
+    "revenue": 1518815515,
+    "vote_average": null,
+    "vote_count": null,
+    "popularity": null,
+    "original_language": null,
+    "imdb_id": null,
+    "tagline": null,
+    "overview": null,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "production_companies": [
+      "Marvel Studios",
+      "Paramount Pictures"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [],
+    "keywords": []
+  }
+]

@@ -1,0 +1,9 @@
+node_modules/
+.env
+# CSV Kaggle brut (plusieurs centaines de Mo) : chacun le télécharge, il n'est pas dans Git
+data/raw/*
+!data/raw/README.md
+# Base PouchDB locale (se régénère avec npm run load:pouch)
+tmdb_films/
+*.log
+.DS_Store
