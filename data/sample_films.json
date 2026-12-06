@@ -9,13 +9,13 @@
     "runtime": 148,
     "budget": 160000000,
     "revenue": 825532764,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
+    "vote_average": 8.364,
+    "vote_count": 34495,
+    "popularity": 83.952,
+    "original_language": "en",
+    "imdb_id": "tt1375666",
+    "tagline": "Your mind is the scene of the crime.",
+    "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
     "genres": [
       "Action",
       "Science Fiction",
@@ -30,8 +30,34 @@
       "United Kingdom",
       "United States of America"
     ],
-    "spoken_languages": [],
-    "keywords": []
+    "spoken_languages": [
+      "English",
+      "French",
+      "Japanese",
+      "Swahili"
+    ],
+    "keywords": [
+      "rescue",
+      "mission",
+      "dream",
+      "airplane",
+      "paris",
+      "france",
+      "virtual reality",
+      "kidnapping",
+      "philosophy",
+      "spy",
+      "allegory",
+      "manipulation",
+      "car crash",
+      "heist",
+      "memory",
+      "architecture",
+      "los angeles",
+      "california",
+      "dream world",
+      "subconscious"
+    ]
   },
   {
     "id": "157336",
@@ -43,13 +69,13 @@
     "runtime": 169,
     "budget": 165000000,
     "revenue": 701729206,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
+    "vote_average": 8.417,
+    "vote_count": 32571,
+    "popularity": 140.241,
+    "original_language": "en",
+    "imdb_id": "tt0816692",
+    "tagline": "Mankind was born on Earth. It was never meant to die here.",
+    "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
     "genres": [
       "Adventure",
       "Drama",
@@ -64,8 +90,43 @@
       "United Kingdom",
       "United States of America"
     ],
-    "spoken_languages": [],
-    "keywords": []
+    "spoken_languages": [
+      "English"
+    ],
+    "keywords": [
+      "rescue",
+      "future",
+      "spacecraft",
+      "race against time",
+      "artificial intelligence (a.i.)",
+      "nasa",
+      "time warp",
+      "dystopia",
+      "expedition",
+      "space travel",
+      "wormhole",
+      "famine",
+      "black hole",
+      "quantum mechanics",
+      "family relationships",
+      "space",
+      "robot",
+      "astronaut",
+      "scientist",
+      "single father",
+      "farmer",
+      "space station",
+      "curious",
+      "space adventure",
+      "time paradox",
+      "thoughtful",
+      "time-manipulation",
+      "father daughter relationship",
+      "2060s",
+      "cornfield",
+      "time manipulation",
+      "complicated"
+    ]
   },
   {
     "id": "155",
@@ -77,13 +138,13 @@
     "runtime": 152,
     "budget": 185000000,
     "revenue": 1004558444,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
+    "vote_average": 8.512,
+    "vote_count": 30619,
+    "popularity": 130.643,
+    "original_language": "en",
+    "imdb_id": "tt0468569",
+    "tagline": "Welcome to a world without rules.",
+    "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
     "genres": [
       "Drama",
       "Action",
@@ -94,80 +155,325 @@
       "DC Comics",
       "Legendary Pictures",
       "Syncopy",
+      "Isobel Griffiths",
       "Warner Bros. Pictures"
     ],
     "production_countries": [
       "United Kingdom",
       "United States of America"
     ],
-    "spoken_languages": [],
-    "keywords": []
+    "spoken_languages": [
+      "English",
+      "Mandarin"
+    ],
+    "keywords": [
+      "joker",
+      "sadism",
+      "chaos",
+      "secret identity",
+      "crime fighter",
+      "superhero",
+      "anti hero",
+      "scarecrow",
+      "based on comic",
+      "vigilante",
+      "organized crime",
+      "tragic hero",
+      "anti villain",
+      "criminal mastermind",
+      "district attorney",
+      "super power",
+      "super villain",
+      "neo-noir"
+    ]
   },
   {
-    "id": "374720",
-    "title": "Dunkirk",
-    "original_title": "Dunkirk",
-    "release_date": "2017-07-19",
-    "release_year": 2017,
+    "id": "19995",
+    "title": "Avatar",
+    "original_title": "Avatar",
+    "release_date": "2009-12-15",
+    "release_year": 2009,
     "status": "Released",
-    "runtime": 106,
-    "budget": 100000000,
-    "revenue": 526940665,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
+    "runtime": 162,
+    "budget": 237000000,
+    "revenue": 2923706026,
+    "vote_average": 7.573,
+    "vote_count": 29815,
+    "popularity": 79.932,
+    "original_language": "en",
+    "imdb_id": "tt0499549",
+    "tagline": "Enter the world of Pandora.",
+    "overview": "In the 22nd century, a paraplegic Marine is dispatched to the moon Pandora on a unique mission, but becomes torn between following orders and protecting an alien civilization.",
     "genres": [
-      "Drama",
       "Action",
-      "Thriller",
-      "War"
+      "Adventure",
+      "Fantasy",
+      "Science Fiction"
     ],
     "production_companies": [
-      "Syncopy",
-      "Warner Bros. Pictures"
+      "Dune Entertainment",
+      "Lightstorm Entertainment",
+      "20th Century Fox",
+      "Ingenious Media"
     ],
     "production_countries": [
       "United States of America",
       "United Kingdom"
     ],
-    "spoken_languages": [],
-    "keywords": []
+    "spoken_languages": [
+      "English",
+      "Spanish"
+    ],
+    "keywords": [
+      "future",
+      "society",
+      "culture clash",
+      "space travel",
+      "space war",
+      "space colony",
+      "tribe",
+      "romance",
+      "alien",
+      "futuristic",
+      "space",
+      "alien planet",
+      "marine",
+      "soldier",
+      "battle",
+      "love affair",
+      "nature",
+      "anti war",
+      "power relations",
+      "joyful"
+    ]
   },
   {
-    "id": "496243",
-    "title": "Parasite",
-    "original_title": "Parasite",
-    "release_date": "2019-05-30",
-    "release_year": 2019,
+    "id": "24428",
+    "title": "The Avengers",
+    "original_title": "The Avengers",
+    "release_date": "2012-04-25",
+    "release_year": 2012,
     "status": "Released",
-    "runtime": 133,
-    "budget": 11363000,
-    "revenue": 496000000,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
+    "runtime": 143,
+    "budget": 220000000,
+    "revenue": 1518815515,
+    "vote_average": 7.71,
+    "vote_count": 29166,
+    "popularity": 98.082,
+    "original_language": "en",
+    "imdb_id": "tt0848228",
+    "tagline": "Some assembly required.",
+    "overview": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
     "genres": [
-      "Comedy",
-      "Thriller",
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "production_companies": [
+      "Marvel Studios"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [
+      "English",
+      "Hindi",
+      "Russian"
+    ],
+    "keywords": [
+      "new york city",
+      "superhero",
+      "shield",
+      "based on comic",
+      "alien invasion",
+      "superhero team",
+      "aftercreditsstinger",
+      "duringcreditsstinger",
+      "marvel cinematic universe (mcu)"
+    ]
+  },
+  {
+    "id": "293660",
+    "title": "Deadpool",
+    "original_title": "Deadpool",
+    "release_date": "2016-02-09",
+    "release_year": 2016,
+    "status": "Released",
+    "runtime": 108,
+    "budget": 58000000,
+    "revenue": 783100000,
+    "vote_average": 7.606,
+    "vote_count": 28894,
+    "popularity": 72.735,
+    "original_language": "en",
+    "imdb_id": "tt1431045",
+    "tagline": "Witness the beginning of a happy ending.",
+    "overview": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life.",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "production_companies": [
+      "20th Century Fox",
+      "The Donners' Company",
+      "Genre Films"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [
+      "English"
+    ],
+    "keywords": [
+      "superhero",
+      "anti hero",
+      "mercenary",
+      "based on comic",
+      "aftercreditsstinger",
+      "duringcreditsstinger"
+    ]
+  },
+  {
+    "id": "299536",
+    "title": "Avengers: Infinity War",
+    "original_title": "Avengers: Infinity War",
+    "release_date": "2018-04-25",
+    "release_year": 2018,
+    "status": "Released",
+    "runtime": 149,
+    "budget": 300000000,
+    "revenue": 2052415039,
+    "vote_average": 8.255,
+    "vote_count": 27713,
+    "popularity": 154.34,
+    "original_language": "en",
+    "imdb_id": "tt4154756",
+    "tagline": "An entire universe. Once and for all.",
+    "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
+    "genres": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "production_companies": [
+      "Marvel Studios"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [
+      "English",
+      "Xhosa"
+    ],
+    "keywords": [
+      "sacrifice",
+      "magic",
+      "superhero",
+      "based on comic",
+      "space",
+      "battlefield",
+      "genocide",
+      "magical object",
+      "super power",
+      "aftercreditsstinger",
+      "marvel cinematic universe (mcu)",
+      "cosmic"
+    ]
+  },
+  {
+    "id": "550",
+    "title": "Fight Club",
+    "original_title": "Fight Club",
+    "release_date": "1999-10-15",
+    "release_year": 1999,
+    "status": "Released",
+    "runtime": 139,
+    "budget": 63000000,
+    "revenue": 100853753,
+    "vote_average": 8.438,
+    "vote_count": 27238,
+    "popularity": 69.498,
+    "original_language": "en",
+    "imdb_id": "tt0137523",
+    "tagline": "Mischief. Mayhem. Soap.",
+    "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+    "genres": [
       "Drama"
     ],
     "production_companies": [
-      "Barunson E&A",
-      "CJ Entertainment"
+      "Regency Enterprises",
+      "Fox 2000 Pictures",
+      "Taurus Film",
+      "Atman Entertainment",
+      "Knickerbocker Films",
+      "The Linson Company",
+      "20th Century Fox"
     ],
     "production_countries": [
-      "South Korea"
+      "United States of America"
     ],
-    "spoken_languages": [],
-    "keywords": []
+    "spoken_languages": [
+      "English"
+    ],
+    "keywords": [
+      "dual identity",
+      "rage and hate",
+      "based on novel or book",
+      "nihilism",
+      "fight",
+      "support group",
+      "dystopia",
+      "insomnia",
+      "alter ego",
+      "breaking the fourth wall",
+      "split personality",
+      "quitting a job",
+      "dissociative identity disorder",
+      "self destructiveness"
+    ]
+  },
+  {
+    "id": "118340",
+    "title": "Guardians of the Galaxy",
+    "original_title": "Guardians of the Galaxy",
+    "release_date": "2014-07-30",
+    "release_year": 2014,
+    "status": "Released",
+    "runtime": 121,
+    "budget": 170000000,
+    "revenue": 772776600,
+    "vote_average": 7.906,
+    "vote_count": 26638,
+    "popularity": 33.255,
+    "original_language": "en",
+    "imdb_id": "tt2015381",
+    "tagline": "All heroes start somewhere.",
+    "overview": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser.",
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "production_companies": [
+      "Marvel Studios"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [
+      "English"
+    ],
+    "keywords": [
+      "spacecraft",
+      "based on comic",
+      "space",
+      "orphan",
+      "adventurer",
+      "aftercreditsstinger",
+      "duringcreditsstinger",
+      "marvel cinematic universe (mcu)"
+    ]
   },
   {
     "id": "680",
@@ -177,15 +483,15 @@
     "release_year": 1994,
     "status": "Released",
     "runtime": 154,
-    "budget": 8000000,
-    "revenue": 213928762,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
+    "budget": 8500000,
+    "revenue": 213900000,
+    "vote_average": 8.488,
+    "vote_count": 25893,
+    "popularity": 74.862,
+    "original_language": "en",
+    "imdb_id": "tt0110912",
+    "tagline": "Just because you are a character doesn't mean you have character.",
+    "overview": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl in three stories that ingeniously trip back and forth in time.",
     "genres": [
       "Thriller",
       "Crime"
@@ -198,137 +504,150 @@
     "production_countries": [
       "United States of America"
     ],
-    "spoken_languages": [],
-    "keywords": []
+    "spoken_languages": [
+      "English",
+      "Spanish",
+      "French"
+    ],
+    "keywords": [
+      "drug dealer",
+      "boxer",
+      "massage",
+      "stolen money",
+      "briefcase",
+      "crime boss",
+      "redemption",
+      "heirloom",
+      "dance competition",
+      "los angeles",
+      "california",
+      "theft",
+      "nonlinear timeline",
+      "multiple storylines",
+      "neo-noir",
+      "hilarious"
+    ]
   },
   {
-    "id": "238",
-    "title": "The Godfather",
-    "original_title": "The Godfather",
-    "release_date": "1972-03-14",
-    "release_year": 1972,
+    "id": "13",
+    "title": "Forrest Gump",
+    "original_title": "Forrest Gump",
+    "release_date": "1994-06-23",
+    "release_year": 1994,
     "status": "Released",
-    "runtime": 175,
-    "budget": 6000000,
-    "revenue": 245066411,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
-    "genres": [
-      "Drama",
-      "Crime"
-    ],
-    "production_companies": [
-      "Paramount Pictures",
-      "Alfran Productions"
-    ],
-    "production_countries": [
-      "United States of America"
-    ],
-    "spoken_languages": [],
-    "keywords": []
-  },
-  {
-    "id": "194",
-    "title": "Amélie",
-    "original_title": "Amélie",
-    "release_date": "2001-04-25",
-    "release_year": 2001,
-    "status": "Released",
-    "runtime": 122,
-    "budget": 10000000,
-    "revenue": 174000000,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
+    "runtime": 142,
+    "budget": 55000000,
+    "revenue": 677387716,
+    "vote_average": 8.477,
+    "vote_count": 25409,
+    "popularity": 92.693,
+    "original_language": "en",
+    "imdb_id": "tt0109830",
+    "tagline": "The world will never be the same once you've seen it through the eyes of Forrest Gump.",
+    "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
     "genres": [
       "Comedy",
+      "Drama",
       "Romance"
     ],
     "production_companies": [
-      "UGC",
-      "Claudie Ossard Productions"
-    ],
-    "production_countries": [
-      "France",
-      "Germany"
-    ],
-    "spoken_languages": [],
-    "keywords": []
-  },
-  {
-    "id": "862",
-    "title": "Toy Story",
-    "original_title": "Toy Story",
-    "release_date": "1995-10-30",
-    "release_year": 1995,
-    "status": "Released",
-    "runtime": 81,
-    "budget": 30000000,
-    "revenue": 394436586,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
-    "genres": [
-      "Animation",
-      "Adventure",
-      "Family",
-      "Comedy"
-    ],
-    "production_companies": [
-      "Pixar",
-      "Walt Disney Pictures"
+      "Paramount",
+      "The Steve Tisch Company",
+      "Wendy Finerman Productions"
     ],
     "production_countries": [
       "United States of America"
     ],
-    "spoken_languages": [],
-    "keywords": []
+    "spoken_languages": [
+      "English"
+    ],
+    "keywords": [
+      "vietnam war",
+      "vietnam veteran",
+      "mentally disabled",
+      "friendship",
+      "usa president",
+      "washington dc",
+      "usa",
+      "post-traumatic stress disorder (ptsd)",
+      "waitress",
+      "china",
+      "based on novel or book",
+      "hippie",
+      "single parent",
+      "parent child relationship",
+      "optimism",
+      "1970s",
+      "drug addiction",
+      "autism",
+      "alabama",
+      "black panther party",
+      "bus stop",
+      "family relationships",
+      "single mother",
+      "military",
+      "anti war protest",
+      "1960s",
+      "college american football",
+      "mother son relationship",
+      "loving",
+      "feel-good"
+    ]
   },
   {
-    "id": "354912",
-    "title": "Coco",
-    "original_title": "Coco",
-    "release_date": "2017-10-27",
-    "release_year": 2017,
+    "id": "671",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "original_title": "Harry Potter and the Philosopher's Stone",
+    "release_date": "2001-11-16",
+    "release_year": 2001,
     "status": "Released",
-    "runtime": 105,
-    "budget": 175000000,
-    "revenue": 800526015,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
+    "runtime": 152,
+    "budget": 125000000,
+    "revenue": 976475550,
+    "vote_average": 7.916,
+    "vote_count": 25379,
+    "popularity": 185.482,
+    "original_language": "en",
+    "imdb_id": "tt0241527",
+    "tagline": "Let the magic begin.",
+    "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
     "genres": [
-      "Family",
-      "Animation",
       "Adventure",
-      "Comedy"
+      "Fantasy"
     ],
     "production_companies": [
-      "Pixar",
-      "Walt Disney Pictures"
+      "Warner Bros. Pictures",
+      "Heyday Films",
+      "1492 Pictures"
     ],
     "production_countries": [
+      "United Kingdom",
       "United States of America"
     ],
-    "spoken_languages": [],
-    "keywords": []
+    "spoken_languages": [
+      "English"
+    ],
+    "keywords": [
+      "witch",
+      "school friend",
+      "friendship",
+      "london",
+      "england",
+      "based on novel or book",
+      "magic",
+      "boarding school",
+      "child hero",
+      "school of witchcraft",
+      "chosen one",
+      "school",
+      "shopping",
+      "fantasy world",
+      "wizard",
+      "christmas",
+      "based on young adult novel",
+      "owl",
+      "wizarding world"
+    ]
   },
   {
     "id": "1726",
@@ -340,60 +659,454 @@
     "runtime": 126,
     "budget": 140000000,
     "revenue": 585174222,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
+    "vote_average": 7.64,
+    "vote_count": 24874,
+    "popularity": 72.897,
+    "original_language": "en",
+    "imdb_id": "tt0371746",
+    "tagline": "Heroes aren't born. They're built.",
+    "overview": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
     "genres": [
       "Action",
       "Science Fiction",
       "Adventure"
     ],
     "production_companies": [
-      "Marvel Studios",
-      "Paramount Pictures",
-      "Fairview Entertainment"
+      "Marvel Studios"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [
+      "English",
+      "Persian",
+      "Urdu",
+      "Arabic"
+    ],
+    "keywords": [
+      "middle east",
+      "superhero",
+      "arms dealer",
+      "malibu",
+      "based on comic",
+      "aftercreditsstinger",
+      "marvel cinematic universe (mcu)",
+      "counterterrorism"
+    ]
+  },
+  {
+    "id": "68718",
+    "title": "Django Unchained",
+    "original_title": "Django Unchained",
+    "release_date": "2012-12-25",
+    "release_year": 2012,
+    "status": "Released",
+    "runtime": 165,
+    "budget": 100000000,
+    "revenue": 425368238,
+    "vote_average": 8.171,
+    "vote_count": 24672,
+    "popularity": 54.224,
+    "original_language": "en",
+    "imdb_id": "tt1853728",
+    "tagline": "Life, liberty and the pursuit of vengeance.",
+    "overview": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+    "genres": [
+      "Drama",
+      "Western"
+    ],
+    "production_companies": [
+      "The Weinstein Company",
+      "Columbia Pictures"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [
+      "English",
+      "French",
+      "German"
+    ],
+    "keywords": [
+      "rescue",
+      "friendship",
+      "bounty hunter",
+      "texas",
+      "slavery",
+      "plantation",
+      "rivalry",
+      "revenge",
+      "shootout",
+      "racism",
+      "kindness",
+      "dentist",
+      "django",
+      "slave trade",
+      "aftercreditsstinger",
+      "black slave",
+      "agreement",
+      "19th century",
+      "chattanooga",
+      "german",
+      "cotton plantation",
+      "plantation owner",
+      "old west",
+      "western",
+      "1850s",
+      "mississippi"
+    ]
+  },
+  {
+    "id": "278",
+    "title": "The Shawshank Redemption",
+    "original_title": "The Shawshank Redemption",
+    "release_date": "1994-09-23",
+    "release_year": 1994,
+    "status": "Released",
+    "runtime": 142,
+    "budget": 25000000,
+    "revenue": 28341469,
+    "vote_average": 8.702,
+    "vote_count": 24649,
+    "popularity": 122.61,
+    "original_language": "en",
+    "imdb_id": "tt0111161",
+    "tagline": "Fear can hold you prisoner. Hope can set you free.",
+    "overview": "Framed in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.",
+    "genres": [
+      "Drama",
+      "Crime"
+    ],
+    "production_companies": [
+      "Castle Rock Entertainment"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [
+      "English"
+    ],
+    "keywords": [
+      "prison",
+      "friendship",
+      "police brutality",
+      "corruption",
+      "based on novel or book",
+      "hope",
+      "prison cell",
+      "delinquent",
+      "redemption",
+      "parole board",
+      "prison escape",
+      "wrongful imprisonment",
+      "interracial friendship",
+      "framed for murder",
+      "1940s",
+      "voiceover"
+    ]
+  },
+  {
+    "id": "299534",
+    "title": "Avengers: Endgame",
+    "original_title": "Avengers: Endgame",
+    "release_date": "2019-04-24",
+    "release_year": 2019,
+    "status": "Released",
+    "runtime": 181,
+    "budget": 356000000,
+    "revenue": 2800000000,
+    "vote_average": 8.263,
+    "vote_count": 23857,
+    "popularity": 91.756,
+    "original_language": "en",
+    "imdb_id": "tt4154796",
+    "tagline": "Avenge the fallen.",
+    "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+    "genres": [
+      "Adventure",
+      "Science Fiction",
+      "Action"
+    ],
+    "production_companies": [
+      "Marvel Studios"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [
+      "English",
+      "Japanese",
+      "Xhosa"
+    ],
+    "keywords": [
+      "superhero",
+      "time travel",
+      "space travel",
+      "time machine",
+      "based on comic",
+      "sequel",
+      "alien invasion",
+      "superhero team",
+      "marvel cinematic universe (mcu)",
+      "alternate timeline",
+      "father daughter relationship",
+      "sister sister relationship"
+    ]
+  },
+  {
+    "id": "603",
+    "title": "The Matrix",
+    "original_title": "The Matrix",
+    "release_date": "1999-03-30",
+    "release_year": 1999,
+    "status": "Released",
+    "runtime": 136,
+    "budget": 63000000,
+    "revenue": 463517383,
+    "vote_average": 8.206,
+    "vote_count": 23815,
+    "popularity": 78.564,
+    "original_language": "en",
+    "imdb_id": "tt0133093",
+    "tagline": "Welcome to the Real World.",
+    "overview": "Set in the 22nd century, The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+    "genres": [
+      "Action",
+      "Science Fiction"
+    ],
+    "production_companies": [
+      "Village Roadshow Pictures",
+      "Groucho II Film Partnership",
+      "Silver Pictures",
+      "Warner Bros. Pictures"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [
+      "English"
+    ],
+    "keywords": [
+      "man vs machine",
+      "martial arts",
+      "dream",
+      "artificial intelligence (a.i.)",
+      "saving the world",
+      "hacker",
+      "self sacrifice",
+      "virtual reality",
+      "fight",
+      "prophecy",
+      "truth",
+      "philosophy",
+      "dystopia",
+      "insurgence",
+      "simulated reality",
+      "cyberpunk",
+      "dream world",
+      "woman director",
+      "messiah",
+      "action hero",
+      "gnosticism",
+      "complex"
+    ]
+  },
+  {
+    "id": "597",
+    "title": "Titanic",
+    "original_title": "Titanic",
+    "release_date": "1997-11-18",
+    "release_year": 1997,
+    "status": "Released",
+    "runtime": 194,
+    "budget": 200000000,
+    "revenue": 2264162353,
+    "vote_average": 7.9,
+    "vote_count": 23637,
+    "popularity": 102.348,
+    "original_language": "en",
+    "imdb_id": "tt0120338",
+    "tagline": "Nothing on Earth could come between them.",
+    "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "production_companies": [
+      "Paramount",
+      "20th Century Fox",
+      "Lightstorm Entertainment"
+    ],
+    "production_countries": [
+      "United States of America"
+    ],
+    "spoken_languages": [
+      "English",
+      "French",
+      "German",
+      "Swedish",
+      "Italian",
+      "Russian"
+    ],
+    "keywords": [
+      "epic",
+      "ship",
+      "drowning",
+      "panic",
+      "shipwreck",
+      "evacuation",
+      "iceberg",
+      "titanic",
+      "forbidden love",
+      "ocean liner",
+      "based on true story",
+      "rich woman poor man",
+      "love",
+      "tragedy",
+      "tragic love",
+      "disaster",
+      "historical fiction",
+      "class differences",
+      "love affair",
+      "historical event",
+      "lifeboat",
+      "star crossed lovers",
+      "sinking ship",
+      "steerage",
+      "rich snob",
+      "disaster movie",
+      "1910s",
+      "sunken ship",
+      "absurd",
+      "sinister",
+      "romantic",
+      "tragic"
+    ]
+  },
+  {
+    "id": "475557",
+    "title": "Joker",
+    "original_title": "Joker",
+    "release_date": "2019-10-01",
+    "release_year": 2019,
+    "status": "Released",
+    "runtime": 122,
+    "budget": 55000000,
+    "revenue": 1074458282,
+    "vote_average": 8.168,
+    "vote_count": 23425,
+    "popularity": 54.522,
+    "original_language": "en",
+    "imdb_id": "tt7286456",
+    "tagline": "Put on a happy face.",
+    "overview": "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic crime figure.",
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Drama"
+    ],
+    "production_companies": [
+      "Warner Bros. Pictures",
+      "Joint Effort",
+      "Village Roadshow Pictures",
+      "Bron Studios",
+      "DC Films"
     ],
     "production_countries": [
       "Canada",
       "United States of America"
     ],
-    "spoken_languages": [],
-    "keywords": []
+    "spoken_languages": [
+      "English"
+    ],
+    "keywords": [
+      "dream",
+      "street gang",
+      "society",
+      "psychopath",
+      "clown",
+      "villain",
+      "based on comic",
+      "murder",
+      "psychological thriller",
+      "criminal mastermind",
+      "mental illness",
+      "anarchy",
+      "character study",
+      "clown makeup",
+      "subway train",
+      "social realism",
+      "supervillain",
+      "tv host",
+      "1980s",
+      "mother son relationship",
+      "origin story",
+      "falling into madness",
+      "depressing"
+    ]
   },
   {
-    "id": "24428",
-    "title": "The Avengers",
-    "original_title": "The Avengers",
-    "release_date": "2012-04-25",
-    "release_year": 2012,
+    "id": "120",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "original_title": "The Lord of the Rings: The Fellowship of the Ring",
+    "release_date": "2001-12-18",
+    "release_year": 2001,
     "status": "Released",
-    "runtime": 143,
-    "budget": 220000000,
-    "revenue": 1518815515,
-    "vote_average": null,
-    "vote_count": null,
-    "popularity": null,
-    "original_language": null,
-    "imdb_id": null,
-    "tagline": null,
-    "overview": null,
+    "runtime": 179,
+    "budget": 93000000,
+    "revenue": 871368364,
+    "vote_average": 8.402,
+    "vote_count": 23323,
+    "popularity": 87.037,
+    "original_language": "en",
+    "imdb_id": "tt0120737",
+    "tagline": "One ring to rule them all",
+    "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
     "genres": [
-      "Science Fiction",
-      "Action",
-      "Adventure"
+      "Adventure",
+      "Fantasy",
+      "Action"
     ],
     "production_companies": [
-      "Marvel Studios",
-      "Paramount Pictures"
+      "New Line Cinema",
+      "WingNut Films",
+      "The Saul Zaentz Company"
     ],
     "production_countries": [
+      "New Zealand",
       "United States of America"
     ],
-    "spoken_languages": [],
-    "keywords": []
+    "spoken_languages": [
+      "English"
+    ],
+    "keywords": [
+      "based on novel or book",
+      "orcs",
+      "elves",
+      "dwarf",
+      "magic",
+      "loss of loved one",
+      "river",
+      "fireworks",
+      "mine",
+      "maze",
+      "mountain",
+      "new zealand",
+      "castle",
+      "volcano",
+      "birthday party",
+      "addiction",
+      "uncle",
+      "fugitive",
+      "battle",
+      "death",
+      "blizzard",
+      "wizard",
+      "journey",
+      "ring",
+      "live action and animation",
+      "sword and sorcery",
+      "nz"
+    ]
   }
 ]
