@@ -1,10 +1,200 @@
 <!doctype html>
 <html lang="fr">
-<head><meta charset="utf-8"><title>Graphe (Apache AGE)</title></head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graphe (Apache AGE)</title>
+<style>
+  :root { --ink:#1d2433; --muted:#667085; --line:#d9dde5; --bg:#f6f7fa; --card:#fff;
+          --societe:#2b6cb0; --genre:#2f855a; --pays:#c05621; --film:#6b46c1; --err:#c53030; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, sans-serif; color: var(--ink); background: var(--bg); margin: 0; padding: 1.5rem 1rem 4rem; }
+  main { max-width: 860px; margin: 0 auto; }
+  a { color: var(--societe); }
+  h1 { margin: .5rem 0 .25rem; }
+  .sub { color: var(--muted); margin: 0 0 1.5rem; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 1.25rem; }
+  section h2 { margin: 0 0 .75rem; font-size: 1.1rem; }
+  .row { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end; }
+  label { display: flex; flex-direction: column; font-size: .85rem; color: var(--muted); gap: .25rem; flex: 1 1 180px; }
+  input, select, button { font: inherit; padding: .5rem .6rem; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); }
+  button { background: var(--ink); color: #fff; border-color: var(--ink); cursor: pointer; }
+  button.danger { background: var(--err); border-color: var(--err); }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--societe); outline-offset: 2px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: .92rem; }
+  th, td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .wrap { overflow-x: auto; }
+  #msg { position: sticky; top: .5rem; z-index: 5; padding: .6rem .9rem; border-radius: 6px; margin-bottom: 1rem; display: none; }
+  #msg.ok { display: block; background: #e6f4ea; border: 1px solid #9ad3ab; }
+  #msg.error { display: block; background: #fdecea; border: 1px solid #f0a8a2; color: var(--err); }
+  .legend span { display: inline-block; margin-right: 1rem; font-size: .85rem; color: var(--muted); }
+  .dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; margin-right: .3rem; }
+  .empty { color: var(--muted); margin-top: 1rem; }
+</style>
+</head>
 <body>
-  <!-- PERSONNE 4 : page Graphe (voir docs/TASKS.md). Fichiers à toi : public/graphe/* -->
+<main>
   <p><a href="../index.html">&larr; Accueil</a></p>
   <h1>Graphe (Apache AGE)</h1>
-  <p>TODO P4</p>
+  <p class="sub legend">
+    <span><i class="dot" style="background:var(--film)"></i>Film</span>
+    <span><i class="dot" style="background:var(--societe)"></i>Société</span>
+    <span><i class="dot" style="background:var(--genre)"></i>Genre</span>
+    <span><i class="dot" style="background:var(--pays)"></i>Pays</span>
+  </p>
+
+  <div id="msg" role="status" aria-live="polite"></div>
+
+  <!-- 1. RECHERCHE -->
+  <section>
+    <h2>Rechercher dans le graphe</h2>
+    <div class="row">
+      <label>Type de recherche
+        <select id="s-type">
+          <option value="coproductions">Coproductions (paires de sociétés)</option>
+          <option value="films-societe">Films d'une société</option>
+          <option value="genres-societe">Genres d'une société</option>
+        </select>
+      </label>
+      <label id="s-soc-wrap">Société
+        <input id="s-soc" placeholder="ex. Syncopy" list="soc-list">
+        <datalist id="soc-list"></datalist>
+      </label>
+      <label style="flex:0 1 90px">Limite
+        <input id="s-limit" type="number" min="1" max="100" value="10">
+      </label>
+      <button id="s-go">Rechercher</button>
+    </div>
+    <div class="wrap"><table id="s-table"></table></div>
+    <p id="s-empty" class="empty">Choisis un type et lance la recherche.</p>
+  </section>
+
+  <!-- 2. AJOUT -->
+  <section>
+    <h2>Ajouter un film</h2>
+    <form id="add-form" class="row">
+      <label>Titre (obligatoire)<input id="a-title" required></label>
+      <label style="flex:0 1 110px">Année<input id="a-year" type="number" min="1850" max="2100"></label>
+      <label style="flex:0 1 160px">Id (facultatif)<input id="a-id" placeholder="auto"></label>
+      <label style="flex-basis:100%">Sociétés (séparées par des virgules)<input id="a-soc" placeholder="Syncopy, Legendary Pictures"></label>
+      <label>Genres<input id="a-gen" placeholder="Drama, Action"></label>
+      <label>Pays<input id="a-pays" placeholder="Morocco, France"></label>
+      <button type="submit">Ajouter le film</button>
+    </form>
+  </section>
+
+  <!-- 3. MODIFICATION / SUPPRESSION -->
+  <section>
+    <h2>Modifier ou supprimer un film</h2>
+    <form id="edit-form" class="row">
+      <label>Id du film<input id="e-id" required placeholder="ex. 27205"></label>
+      <label>Nouveau titre<input id="e-title"></label>
+      <label style="flex:0 1 110px">Nouvelle année<input id="e-year" type="number" min="1850" max="2100"></label>
+      <button type="submit">Modifier le film</button>
+      <button type="button" id="e-del" class="danger">Supprimer le film</button>
+    </form>
+  </section>
+</main>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+  const list = (v) => v.split(',').map((x) => x.trim()).filter(Boolean);
+
+  function say(text, kind = 'ok') { const m = $('msg'); m.textContent = text; m.className = kind; }
+
+  // Appel API : lève une erreur avec le message { error } du serveur
+  async function api(url, options) {
+    const res = await fetch(url, options);
+    const body = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(body.error || `Erreur ${res.status}`);
+    return body;
+  }
+  const send = (method, url, data) => api(url, {
+    method, headers: { 'Content-Type': 'application/json' }, body: data ? JSON.stringify(data) : undefined,
+  });
+
+  // ---------- 1. Recherche ----------
+  const COLUMNS = {
+    'coproductions':   [['societe_a', 'Société A'], ['societe_b', 'Société B'], ['nb_films', 'Films en commun']],
+    'films-societe':   [['id', 'Id'], ['title', 'Titre'], ['year', 'Année']],
+    'genres-societe':  [['genre', 'Genre'], ['nb_films', 'Nombre de films']],
+  };
+
+  function syncType() { $('s-soc-wrap').style.display = $('s-type').value === 'coproductions' ? 'none' : ''; }
+  $('s-type').addEventListener('change', syncType);
+  syncType();
+
+  async function search() {
+    const type = $('s-type').value;
+    const params = new URLSearchParams({ type, limit: $('s-limit').value || 10 });
+    if (type !== 'coproductions') {
+      if (!$('s-soc').value.trim()) return say('Indique le nom d\'une société pour ce type de recherche.', 'error');
+      params.set('societe', $('s-soc').value.trim());
+    }
+    try {
+      const { results } = await api('/api/graph/search?' + params);
+      const cols = COLUMNS[type];
+      $('s-table').innerHTML = results.length
+        ? '<thead><tr>' + cols.map(([, h]) => `<th>${h}</th>`).join('') + '</tr></thead><tbody>' +
+          results.map((r) => '<tr>' + cols.map(([k]) => `<td>${esc(r[k])}</td>`).join('') + '</tr>').join('') + '</tbody>'
+        : '';
+      $('s-empty').style.display = results.length ? 'none' : '';
+      $('s-empty').textContent = 'Aucun résultat pour cette recherche.';
+      say(`${results.length} résultat(s).`);
+      if (type === 'coproductions') fillSocieteSuggestions(results);
+    } catch (e) { say(e.message, 'error'); }
+  }
+  $('s-go').addEventListener('click', search);
+
+  // Les sociétés vues dans les coproductions servent de suggestions pour les autres recherches
+  function fillSocieteSuggestions(rows) {
+    const names = [...new Set(rows.flatMap((r) => [r.societe_a, r.societe_b]))];
+    $('soc-list').innerHTML = names.map((n) => `<option value="${esc(n)}">`).join('');
+  }
+
+  // ---------- 2. Ajout ----------
+  $('add-form').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const film = {
+      title: $('a-title').value.trim(),
+      societes: list($('a-soc').value), genres: list($('a-gen').value), pays: list($('a-pays').value),
+    };
+    if ($('a-year').value) film.year = Number($('a-year').value);
+    if ($('a-id').value.trim()) film.id = $('a-id').value.trim();
+    try {
+      const created = await send('POST', '/api/graph/films', film);
+      say(`Film ajouté : « ${created.title} » (id ${created.id}).`);
+      $('e-id').value = created.id;
+      ev.target.reset();
+    } catch (e) { say(e.message, 'error'); }
+  });
+
+  // ---------- 3. Modification / suppression ----------
+  $('edit-form').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const id = $('e-id').value.trim();
+    const changes = {};
+    if ($('e-title').value.trim()) changes.title = $('e-title').value.trim();
+    if ($('e-year').value) changes.year = Number($('e-year').value);
+    if (!Object.keys(changes).length) return say('Renseigne un nouveau titre ou une nouvelle année.', 'error');
+    try {
+      const f = await send('PUT', '/api/graph/films/' + encodeURIComponent(id), changes);
+      say(`Film modifié : « ${f.title} » (${f.year ?? 'année inconnue'}).`);
+    } catch (e) { say(e.message, 'error'); }
+  });
+
+  $('e-del').addEventListener('click', async () => {
+    const id = $('e-id').value.trim();
+    if (!id) return say('Indique l\'id du film à supprimer.', 'error');
+    if (!confirm(`Supprimer le film ${id} et ses liens dans le graphe ?`)) return;
+    try {
+      await send('DELETE', '/api/graph/films/' + encodeURIComponent(id));
+      say(`Film ${id} supprimé (les sociétés, genres et pays restent dans le graphe).`);
+      $('edit-form').reset();
+    } catch (e) { say(e.message, 'error'); }
+  });
+</script>
 </body>
 </html>

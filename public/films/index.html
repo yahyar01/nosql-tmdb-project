@@ -1,10 +1,230 @@
 <!doctype html>
 <html lang="fr">
-<head><meta charset="utf-8"><title>Films (PouchDB)</title></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Films — TMDB NoSQL</title>
+  <meta name="description" content="Exploration et CRUD des 20 000 films du dataset TMDB, base documentaire PouchDB.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M22 18h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V22a4 4 0 0 1 4-4Z' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M18 30h28M18 38h28M26 18v28M38 18v28' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
 <body>
-  <!-- PERSONNE 3 : page Films (voir docs/TASKS.md). Fichiers à toi : public/films/* -->
-  <p><a href="../index.html">&larr; Accueil</a></p>
-  <h1>Films (PouchDB)</h1>
-  <p>TODO P3</p>
+  <header class="topbar">
+    <a class="back-link" href="../index.html" aria-label="Retour à l'accueil">&#8592; Accueil</a>
+    <div class="brand">
+      <span class="logo" aria-hidden="true">&#127916;</span>
+      <span class="brand-text">TMDB&nbsp;NoSQL <span class="brand-sep">/</span> Films</span>
+    </div>
+    <span class="badge">PouchDB</span>
+    <div class="api-status" id="apiStatus" data-state="idle" title="État de l'API">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="status-text">API</span>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Base documentaire &middot; 20&nbsp;000 films</p>
+        <h1>Films</h1>
+        <p class="lede">Recherchez, filtrez et modifiez le catalogue TMDB stocké en documents JSON&nbsp;: chaque film est un document PouchDB, son <code>id</code> est la clé.</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="statTotal">&mdash;</span>
+        <span class="stat-label">films correspondants</span>
+      </div>
+    </section>
+
+    <section class="panel filters" aria-label="Recherche et filtres">
+      <div class="field field-search">
+        <label for="search">Recherche par titre</label>
+        <div class="input-wrap">
+          <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <input id="search" type="search" placeholder="Inception, Batman, Am&eacute;lie&hellip;" autocomplete="off" spellcheck="false">
+        </div>
+      </div>
+      <div class="field">
+        <label for="genre">Genre</label>
+        <select id="genre">
+          <option value="">Tous les genres</option>
+        </select>
+      </div>
+      <div class="field field-year">
+        <label for="year">Année</label>
+        <input id="year" type="number" min="1888" max="2100" step="1" inputmode="numeric" placeholder="2010">
+      </div>
+      <button type="button" class="btn ghost" id="resetFilters">Réinitialiser</button>
+      <button type="button" class="btn primary" id="openCreate">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="btn-icon"><path d="M12 5v14M5 12h14"></path></svg>
+        Ajouter un film
+      </button>
+    </section>
+
+    <section class="panel table-card" id="tableCard" aria-label="Liste des films">
+      <div class="banner error" id="errorBanner" role="alert" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="banner-icon"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.5"></path></svg>
+        <p id="errorText"></p>
+        <button type="button" class="btn small ghost" id="retryBtn">Réessayer</button>
+      </div>
+
+      <div class="table-wrap" id="tableWrap">
+        <table class="films-table">
+          <caption class="sr-only">Films du catalogue, 20 par page</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="col-title">Titre</th>
+              <th scope="col" class="col-year">Année</th>
+              <th scope="col" class="col-genres">Genres</th>
+              <th scope="col" class="col-budget">Budget</th>
+              <th scope="col" class="col-actions"><span class="sr-only">Actions</span></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="empty" id="emptyState" hidden>
+        <div class="empty-art" aria-hidden="true">&#127909;</div>
+        <h2 id="emptyTitle">Aucun film</h2>
+        <p id="emptyText">Aucun résultat.</p>
+        <button type="button" class="btn ghost" id="emptyReset" hidden>Effacer les filtres</button>
+      </div>
+
+      <footer class="table-foot">
+        <p class="range" id="range">&mdash;</p>
+        <nav class="pager" aria-label="Pagination">
+          <button type="button" class="btn small ghost" id="prev" aria-label="Page précédente">&#8249; Précédent</button>
+          <span class="page-info" id="pageInfo">Page 1 / 1</span>
+          <button type="button" class="btn small ghost" id="next" aria-label="Page suivante">Suivant &#8250;</button>
+        </nav>
+      </footer>
+    </section>
+
+    <p class="foot-note">
+      Données&nbsp;: <code>data/films.json</code> &middot; API&nbsp;: <code>GET /api/films</code>, <code>GET /api/genres</code> &middot;
+      contrat&nbsp;: <code>docs/API_CONTRACT.md</code>
+    </p>
+  </main>
+
+  <!-- ============ Formulaire d'ajout / modification ============ -->
+  <dialog id="filmDialog" class="modal" aria-labelledby="dialogTitle">
+    <form id="filmForm" class="modal-card" novalidate>
+      <header class="modal-head">
+        <div>
+          <p class="eyebrow" id="dialogEyebrow">Nouveau document</p>
+          <h2 id="dialogTitle">Ajouter un film</h2>
+        </div>
+        <button type="button" class="icon-btn" id="closeDialog" aria-label="Fermer la fenêtre">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+        </button>
+      </header>
+
+      <div class="modal-body">
+        <div class="banner error" id="formError" role="alert" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="banner-icon"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.5"></path></svg>
+          <p id="formErrorText"></p>
+        </div>
+
+        <div class="grid">
+          <label class="field span-2" for="filmTitle">
+            <span class="label-text">Titre <abbr title="obligatoire">*</abbr></span>
+            <input id="filmTitle" name="title" type="text" maxlength="300" required autocomplete="off" placeholder="Inception">
+          </label>
+          <label class="field" for="filmDate">
+            <span class="label-text">Date de sortie</span>
+            <input id="filmDate" name="release_date" type="date">
+          </label>
+          <label class="field" for="filmBudget">
+            <span class="label-text">Budget (USD)</span>
+            <input id="filmBudget" name="budget" type="number" min="0" step="1000" inputmode="numeric" placeholder="160000000">
+          </label>
+          <label class="field" for="filmRuntime">
+            <span class="label-text">Durée (minutes)</span>
+            <input id="filmRuntime" name="runtime" type="number" min="0" step="1" inputmode="numeric" placeholder="148">
+          </label>
+          <label class="field" for="filmVote">
+            <span class="label-text">Note (sur 10)</span>
+            <input id="filmVote" name="vote_average" type="number" min="0" max="10" step="0.1" inputmode="decimal" placeholder="8.4">
+          </label>
+          <label class="field span-2" for="filmOverview">
+            <span class="label-text">Synopsis</span>
+            <textarea id="filmOverview" name="overview" rows="3" maxlength="2000" placeholder="Résumé du film&hellip;"></textarea>
+          </label>
+        </div>
+
+        <fieldset class="genres-fieldset">
+          <legend>Genres</legend>
+          <div class="chips" id="genreChips"></div>
+          <div class="add-genre">
+            <input id="customGenre" type="text" maxlength="60" placeholder="Ajouter un genre (ex. Documentary)" autocomplete="off">
+            <button type="button" class="btn small ghost" id="addGenreBtn">Ajouter</button>
+          </div>
+          <p class="hint">Les genres cochés sont envoyés dans le tableau <code>genres</code> du document.</p>
+        </fieldset>
+
+        <details class="advanced">
+          <summary>Sociétés, pays, langues et mots-clés</summary>
+          <div class="grid">
+            <label class="field span-2" for="filmCompanies">
+              <span class="label-text">Sociétés de production</span>
+              <input id="filmCompanies" type="text" placeholder="Legendary Pictures, Syncopy, Warner Bros. Pictures">
+            </label>
+            <label class="field span-2" for="filmCountries">
+              <span class="label-text">Pays de production</span>
+              <input id="filmCountries" type="text" placeholder="United Kingdom, United States of America">
+            </label>
+            <label class="field span-2" for="filmLanguages">
+              <span class="label-text">Langues parlées</span>
+              <input id="filmLanguages" type="text" placeholder="English, French">
+            </label>
+            <label class="field span-2" for="filmKeywords">
+              <span class="label-text">Mots-clés</span>
+              <input id="filmKeywords" type="text" placeholder="dream, heist, paris">
+            </label>
+          </div>
+          <p class="hint">Séparez les valeurs par des virgules.</p>
+        </details>
+      </div>
+
+      <footer class="modal-foot">
+        <p class="modal-hint" id="modalHint">Seul le titre est obligatoire.</p>
+        <div class="modal-actions">
+          <button type="button" class="btn ghost" id="cancelDialog">Annuler</button>
+          <button type="submit" class="btn primary" id="submitBtn">Créer le film</button>
+        </div>
+      </footer>
+
+      <div class="form-loading" id="formLoading" hidden>
+        <span class="spinner" aria-hidden="true"></span>
+        <p>Chargement du document&hellip;</p>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ============ Confirmation de suppression ============ -->
+  <dialog id="confirmDialog" class="modal confirm" aria-labelledby="confirmTitle">
+    <form method="dialog" class="modal-card narrow">
+      <header class="modal-head">
+        <div>
+          <p class="eyebrow">Suppression définitive</p>
+          <h2 id="confirmTitle">Supprimer ce film&nbsp;?</h2>
+        </div>
+      </header>
+      <div class="modal-body">
+        <p id="confirmText">Cette action est irréversible.</p>
+        <p class="hint">Le document sera retiré de la base PouchDB (<code>DELETE /api/films/:id</code>).</p>
+      </div>
+      <footer class="modal-foot">
+        <div class="modal-actions">
+          <button type="submit" class="btn ghost" value="cancel" formnovalidate>Annuler</button>
+          <button type="submit" class="btn danger" value="confirm" id="confirmDeleteBtn">Supprimer</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="app.js"></script>
 </body>
 </html>

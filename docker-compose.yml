@@ -7,9 +7,9 @@ services:
     ports:
       - "5455:5432"
     environment:
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
-      POSTGRES_DB: tmdb
+      POSTGRES_USER: postgresqluser
+      POSTGRES_PASSWORD: postgresqlpassword
+      POSTGRES_DB: postgresqlDB
     volumes:
       - age_data:/var/lib/postgresql/data
 volumes:
