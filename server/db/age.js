@@ -1,4 +1,4 @@
-// ============ PERSONNE 2 : connexion Apache AGE ============
+// Connexion Apache AGE
 // Partagé par scripts/load-age.js (chargement) et server/routes/graph.js (API).
 const { Pool } = require('pg');
 

@@ -1,7 +1,7 @@
 {
   "name": "nosql-tmdb",
   "version": "1.0.0",
-  "description": "Projet NoSQL : TMDB Movies - PouchDB (document) + Apache AGE (graphe)",
+  "description": "TMDB Movies : base document (PouchDB) + base graphe (Apache AGE), API Express et deux interfaces web",
   "main": "server/server.js",
   "scripts": {
     "extract": "node scripts/extract.js",
@@ -16,5 +16,21 @@
     "pg": "^8.11.5",
     "pouchdb": "^9.0.0",
     "pouchdb-find": "^9.0.0"
-  }
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yahyar01/nosql-tmdb-project.git"
+  },
+  "keywords": [
+    "nosql",
+    "pouchdb",
+    "apache-age",
+    "graph-database",
+    "cypher",
+    "express",
+    "tmdb"
+  ]
 }

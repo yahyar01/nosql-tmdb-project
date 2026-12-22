@@ -4,6 +4,6 @@ node_modules/
 data/raw/*
 !data/raw/README.md
 # Base PouchDB locale (se régénère avec npm run load:pouch)
-tmdb_films/
+tmdb_films*/
 *.log
 .DS_Store

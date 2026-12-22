@@ -1,8 +1,8 @@
 /* =============================================================================
-   P3 — Interface Films (PouchDB)
+   Interface Films (PouchDB)
    -----------------------------------------------------------------------------
    Page 100 % JavaScript natif : aucun framework, aucune dépendance, un seul
-   fichier. Elle consomme uniquement le contrat docs/API_CONTRACT.md, donc elle
+   fichier. Elle consomme uniquement l'API REST, donc elle
    fonctionne à l'identique contre `npm run mock` puis contre le vrai serveur.
 
    Organisation du fichier :

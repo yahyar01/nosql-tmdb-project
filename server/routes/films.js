@@ -1,5 +1,5 @@
-// ============ PERSONNE 1 : routes PouchDB ============
-// Contrat : docs/API_CONTRACT.md (section A). Ce routeur est monté sur /api,
+// Routes PouchDB
+// Ce routeur est monté sur /api,
 // donc router.get('/films') répond à GET /api/films.
 const express = require('express');
 const router = express.Router();

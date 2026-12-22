@@ -1,69 +1,109 @@
-# Projet NoSQL : TMDB Movies
+# TMDB Movies : PouchDB + Apache AGE
 
-Dataset : [Full TMDB Movies Dataset 2024 (1M Movies)](https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies)
-Types NoSQL : **Document** (PouchDB) + **Graphe** (Apache AGE)
+Application web qui explore **20 000 films du dataset TMDB** avec deux bases NoSQL complémentaires, toutes deux en local :
 
+- **PouchDB** (base *document*) : la fiche complète de chaque film, avec recherche, filtres et pagination.
+- **Apache AGE** (base *graphe*, extension de PostgreSQL) : les relations entre films, sociétés de production, genres et pays, interrogées en openCypher.
 
-## Structure
+Un serveur **Node.js / Express** expose une API REST (CRUD) aux deux interfaces web, écrites en JavaScript natif, sans framework.
+
+> Projet universitaire NoSQL, réalisé en groupe de quatre. Ce dépôt en est la version propre et documentée.
+
+![Aperçu de la page Graphe](screenshots/graphe.png)
+
+## Fonctionnalités
+
+**Page Films (PouchDB)**
+- Liste paginée avec filtres par genre, année et titre
+- Création, modification et suppression d'un film
+
+**Page Graphe (Apache AGE)**
+- Trois recherches : **coproductions** (paires de sociétés ayant produit les mêmes films), **films d'une société**, **genres d'une société**
+- Ajout, modification et suppression d'un film, avec création automatique des liens (société, genre, pays)
+
+## Architecture
 
 ```
-nosql-tmdb/
-├── README.md
-├── package.json
-├── docker-compose.yml          # lance Apache AGE (PostgreSQL + graphe)
-├── .env.example                # copier en .env
-├── .gitignore
-├── docs/
-│   ├── API_CONTRACT.md         # le contrat des 8 routes (à lire en premier)
-│   ├── TASKS.md                # qui fait quoi, et comment
-│   └── RESOURCES.md            # tutoriels, vidéos, dépôts
-├── data/
-│   ├── raw/                    # CSV Kaggle (non versionné)
-│   ├── films.json              # 20 000 films nettoyés (généré par extract.js, versionné ; absent tant que ce n'est pas fait)
-│   └── sample_films.json       # 12 films D'EXEMPLE (valeurs approximatives) pour développer sans attendre
-├── scripts/
-│   ├── extract.js              # CSV -> films.json        (fait)
-│   ├── load-pouch.js           # films.json -> PouchDB    (P1)
-│   └── load-age.js             # films.json -> AGE        (P2)
-├── server/
-│   ├── server.js               # vrai serveur Express
-│   ├── mock-server.js          # FAUSSE API pour développer les pages (P3, P4)
-│   ├── db/pouch.js             # connexion PouchDB        (P1)
-│   ├── db/age.js               # connexion AGE            (P2)
-│   ├── routes/films.js         # routes /api/films        (P1)
-│   └── routes/graph.js         # routes /api/graph        (P2)
-└── public/
-    ├── index.html              # liens vers les deux pages
-    ├── films/                  # page Films               (P3)
-    └── graphe/                 # page Graphe              (P4)
+Navigateur (public/films, public/graphe)
+        │  HTTP / JSON  (API REST)
+        ▼
+Serveur Express (server/server.js)
+   ├── routes/films.js ──► db/pouch.js ──► PouchDB (dossier local)
+   └── routes/graph.js ──► db/age.js   ──► PostgreSQL + Apache AGE (Docker)
+
+data/films.json ──► scripts/load-pouch.js ──► PouchDB
+                └─► scripts/load-age.js   ──► graphe AGE
 ```
 
-## Démarrage (chacun, une fois)
+### Modèle du graphe
+
+```
+(Societe {nom}) -[:A_PRODUIT]-> (Film {tmdb_id, title, year}) -[:A_GENRE]->    (Genre {nom})
+                                                              -[:TOURNE_DANS]-> (Pays {nom})
+```
+
+Chargé avec les données réelles : **20 000 films, 17 444 sociétés, 19 genres, 133 pays, 138 009 liens** (61 306 `A_PRODUIT`, 48 718 `A_GENRE`, 27 985 `TOURNE_DANS`).
+
+## Points techniques
+
+- **Requêtes Cypher paramétrées** : `server/db/age.js` enveloppe chaque requête dans `SELECT * FROM cypher(...)` et envoie les valeurs en JSON (`$1`). Aucune apostrophe à échapper, aucune injection possible.
+- **Chargement par lots** : `UNWIND $rows` insère 1 000 nœuds ou 500 liens par requête. Le graphe complet se charge en **environ 30 à 45 secondes**.
+- **Index GIN créés avant les liens** : sans eux, chaque `MATCH` sur une propriété parcourt toute la table du label (vérifié avec `EXPLAIN` : parcours séquentiel contre parcours par index).
+- **Transaction à l'ajout** d'un film, **`MERGE`** pour réutiliser les sociétés, genres et pays existants, **`DETACH DELETE`** pour supprimer un film avec ses liens.
+- **Vérification automatique** : le script de chargement compare à la fin les comptes attendus et ceux présents en base (code de sortie non nul en cas d'écart).
+- **Fausse API** (`npm run mock`) qui respecte le même contrat : les interfaces se développent sans aucune base.
+- **Extraction reproductible** : `scripts/extract.js` lit le CSV Kaggle en flux, nettoie (statut, films adultes, champs vides, doublons) et produit `data/films.json`.
+
+## Lancer le projet
+
+**Prérequis** : Node.js 20.12 ou plus, Docker.
 
 ```bash
-git clone <url-du-depot>
-cd nosql-tmdb
+git clone https://github.com/yahyar01/nosql-tmdb-project.git
+cd nosql-tmdb-project
 npm install
-git checkout -b p1-pouch        # ta branche (p2-age, p3-films, p4-graphe)
+cp .env.example .env          # sous PowerShell : Copy-Item .env.example .env
+
+docker compose up -d          # démarre Apache AGE (port 5455)
+npm run load:age              # construit le graphe (utilise --reset pour recommencer)
+npm run load:pouch            # remplit PouchDB
+npm start                     # http://localhost:3000
 ```
 
-Puis lis `docs/TASKS.md` (ta partie) et `docs/API_CONTRACT.md`.
+Ouvre ensuite http://localhost:3000 : la page d'accueil mène aux deux interfaces.
 
-## Générer `data/films.json` (une seule personne, une seule fois)
+Pour tester l'interface sans aucune base : `npm run mock`.
 
-1. Télécharge le CSV sur Kaggle et place-le dans `data/raw/` (voir `data/raw/README.md`).
-2. `npm run extract` (par défaut 20 000 films). Pour plus : `node scripts/extract.js data/raw/FICHIER.csv --limit 50000`.
-3. Copie le bilan affiché dans le terminal (genres, sociétés, pays...) : il servira au rapport.
-4. Commit et push `data/films.json`. Cette commande remplace aussi `sample_films.json` par 20 vrais films du dataset.
+> `data/films.json` est déjà dans le dépôt. Pour le régénérer depuis Kaggle, place le CSV dans `data/raw/` (voir `data/raw/README.md`) puis lance `npm run extract`.
 
 ## Commandes
 
 | Commande | Rôle |
 |---|---|
-| `npm run mock` | Fausse API sur http://localhost:3000 (pour P3 et P4, aucune base nécessaire) |
-| `docker compose up -d` | Démarre Apache AGE (port 5455) |
-| `npm run load:pouch` | Charge les films dans PouchDB (P1) |
-| `npm run load:age` | Charge le graphe dans AGE (P2) |
-| `npm start` | Vrai serveur (PouchDB + AGE) |
+| `npm start` | Serveur Express (PouchDB + AGE) |
+| `npm run mock` | Fausse API en mémoire, sans base |
+| `npm run extract` | CSV Kaggle → `data/films.json` (20 000 films) |
+| `npm run load:pouch` | `films.json` → PouchDB |
+| `npm run load:age` | `films.json` → graphe AGE (`-- --reset`, `-- --limit 1000`) |
+| `docker compose up -d` | Démarre Apache AGE |
 
-Ne lance pas `mock` et `start` en même temps : ils utilisent le même port (`PORT=3001 npm run mock` si besoin).
+## Structure
+
+```
+├── docker-compose.yml        Apache AGE (PostgreSQL + graphe)
+├── .env.example              configuration (copier en .env)
+├── data/                     films.json (20 000 films), échantillon, CSV brut (non versionné)
+├── scripts/                  extract.js, load-pouch.js, load-age.js
+├── server/                   server.js, mock-server.js, db/, routes/
+└── public/                   index.html, films/, graphe/
+```
+
+## Dépannage
+
+- **`LOAD 'age'` ou connexion refusée** : vérifie que le conteneur tourne (`docker compose ps`) et que `.env` correspond à `docker-compose.yml`. Si tu as changé les identifiants après un premier lancement, recrée la base : `docker compose down -v`, puis `docker compose up -d`.
+- **« Le graphe contient déjà N nœuds »** : relance avec `npm run load:age -- --reset`.
+- **Sauvegarde du graphe** : `pg_dump` / `pg_restore` ne sont pas fiables pour les graphes AGE ; recharge plutôt `films.json` avec le script.
+
+## Données
+
+Dataset : [Full TMDB Movies Dataset (Kaggle, asaniczka)](https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies), soumis à ses propres conditions d'utilisation.

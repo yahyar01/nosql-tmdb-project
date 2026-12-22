@@ -1,4 +1,4 @@
-// ============ PERSONNE 1 : data/films.json -> PouchDB ============
+// data/films.json -> PouchDB
 // Lancer :  npm run load:pouch
 // Pour recharger de zéro : supprimer d'abord le dossier tmdb_films/
 const fs = require('fs');

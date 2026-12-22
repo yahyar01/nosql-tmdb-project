@@ -9,4 +9,4 @@ Si ton fichier s'appelle autrement, passe son chemin en argument :
     node scripts/extract.js data/raw/MON_FICHIER.csv
 
 Ce CSV n'est pas versionné dans Git (trop gros). Le fichier `data/films.json`
-(20 000 films nettoyés) EST dans Git : les autres membres n'ont donc pas besoin du CSV.
+(20 000 films nettoyés) EST dans Git : le CSV n’est donc pas nécessaire pour lancer le projet.

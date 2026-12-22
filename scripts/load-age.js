@@ -1,4 +1,4 @@
-// ============ PERSONNE 2 : data/films.json -> graphe Apache AGE ============
+// data/films.json -> graphe Apache AGE
 //
 //   npm run load:age                    (tout data/films.json)
 //   node scripts/load-age.js --limit 1000      (TEST : seulement les 1000 premiers films)
@@ -6,7 +6,7 @@
 //   Sans --reset : un graphe existant mais VIDE (créé à la main) est réutilisé ; un graphe rempli est refusé.
 //   node scripts/load-age.js --file data/sample_films.json
 //
-// Modèle (voir docs/API_CONTRACT.md) :
+// Modèle :
 //   (Societe {nom})-[:A_PRODUIT]->(Film {tmdb_id, title, year})
 //   (Film)-[:A_GENRE]->(Genre {nom})
 //   (Film)-[:TOURNE_DANS]->(Pays {nom})

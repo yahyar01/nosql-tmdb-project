@@ -1,5 +1,5 @@
-// ============ PERSONNE 2 : routes Apache AGE (monté sur /api/graph) ============
-// Contrat : docs/API_CONTRACT.md, section B. Réponses identiques à server/mock-server.js.
+// Routes Apache AGE (montées sur /api/graph)
+// Réponses identiques à server/mock-server.js.
 // Toutes les valeurs variables passent par `params` (jamais collées dans le texte Cypher).
 const express = require('express');
 const { getClient, cypher } = require('../db/age');

@@ -1,4 +1,4 @@
-// ============ PERSONNE 1 : connexion PouchDB (partagée par scripts/load-pouch.js et routes/films.js) ============
+// Connexion PouchDB (partagée par scripts/load-pouch.js et routes/films.js)
 // PouchDB = base de DOCUMENTS (JSON). Ici elle est stockée dans un dossier local (par défaut "tmdb_films/").
 // Un document = un film. Chaque document a un _id (unique) et un _rev (numéro de révision géré par PouchDB).
 const PouchDB = require('pouchdb');

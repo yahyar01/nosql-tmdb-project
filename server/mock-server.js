@@ -1,7 +1,7 @@
 /**
- * mock-server.js : FAUSSE API qui respecte docs/API_CONTRACT.md
+ * mock-server.js : FAUSSE API qui expose les mêmes routes que server.js
  *
- * Sert à P3 (front Films) et P4 (front Graphe) pour développer SANS attendre
+ * Sert à développer les deux pages SANS attendre
  * les vraies bases. Les données vivent en mémoire (elles se réinitialisent au redémarrage).
  *
  * Lancer :  npm run mock      puis ouvrir http://localhost:3000
