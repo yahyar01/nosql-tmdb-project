@@ -7,9 +7,7 @@ Application web qui explore **20 000 films du dataset TMDB** avec deux bases NoS
 
 Un serveur **Node.js / Express** expose une API REST (CRUD) aux deux interfaces web, écrites en JavaScript natif, sans framework.
 
-> Projet universitaire NoSQL, réalisé en groupe de quatre. Ce dépôt en est la version propre et documentée.
 
-![Aperçu de la page Graphe](screenshots/graphe.png)
 
 ## Fonctionnalités
 
